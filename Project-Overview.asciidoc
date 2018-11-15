@@ -1,0 +1,30 @@
+# PhPSecureWeb
+Team project work for Secure Web Application Module
+
+
+For this module the assignment is to develop an application as a member of a team of a 3 and create a EE SMS server that accepts SMS/GPRS messages and stores them in XML format and get them to download via a EE SOAP server. 
+
+The tasks that need to be carried out for the assignment are:
+
+- use a PHP SOAP client to download SMS messages from the M2M Connect server.
+- Parse all downloaded messages.
+- Validate all content.
+- Store the downloaded message (content and metadata) in the database.
+- Display the message content and metadata on the web-browser. 
+        - Message metadata - e.g. source SIM number, Name, E-Mail address.
+        - Message content - e.g. state of switches on the board, temprature, key-pad value, etc
+
+A Complete implementation will include different methodologies and technologies that have been discussed from the lecturers throughout the year.
+
+-MVC (Model View Controller) Architecture and single point of access
+-Object Oriented PHP
+-SLIM Micro-framework
+-Application of security techniques and avoidance of common web apps vulnerabilities
+-Unit and security testing
+-Validated HTML5 (Using CSS)
+-MySQL
+-SOAP & WSDL
+-Docblock comments
+-Consistent coding style
+-Use of subversion control server
+Validation of all web pages. 
